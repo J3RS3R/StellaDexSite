@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stelladex — Politique de confidentialité / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #070d1f;
+      --card: #0e1833;
+      --border: rgba(255, 209, 102, 0.22);
+      --text: #e6edf7;
+      --muted: #9eb0cf;
+      --accent: #ffd166;
+      --cyan: #67c7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #102047 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 64px;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+    h1 { margin: 0; font-size: 1.55rem; color: var(--accent); letter-spacing: 0.03em; }
+    h2 { color: var(--cyan); font-size: 1.12rem; margin-top: 24px; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    li { margin-bottom: 6px; }
+    .muted { color: var(--muted); font-size: 0.88rem; }
+    .lang-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+    .lang-nav a {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 99px;
+      font-size: 0.85rem;
+    }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 36px 0; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 5px; font-size: 0.88em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>✦ STELLADEX</h1>
+        <div class="muted">Politique de confidentialité · Privacy Policy · Política de privacidad · Datenschutz · Informativa sulla privacy · プライバシーポリシー · Privacidade · Prywatność · 隐私政策 · Ochrana soukromí · מדיניות פרטיות · سياسة الخصوصية</div>
+      </div>
+      <nav class="lang-nav">
+        <a href="#fr">FR</a>
+        <a href="#en">EN</a>
+        <a href="#es">ES</a>
+        <a href="#de">DE</a>
+        <a href="#it">IT</a>
+        <a href="#ja">JA</a>
+        <a href="#pt">PT</a>
+        <a href="#pl">PL</a>
+        <a href="#zh">ZH</a>
+        <a href="#cs">CS</a>
+        <a href="#he">HE</a>
+        <a href="#ar">AR</a>
+      </nav>
+    </header>
+
+    <section id="fr">
+      <h2>🇫🇷 Politique de confidentialité (Français)</h2>
+      <p class="muted">Dernière mise à jour : décembre 2026</p>
+      <p>
+        <strong>Stelladex</strong> respecte strictement votre vie privée. L’application ne crée aucun compte propriétaire,
+        ne collecte aucune donnée personnelle nominative, n’intègre aucun outil d’analyse comportementale et ne vend
+        aucune donnée à des tiers.
+      </p>
+      <ul>
+        <li><strong>Stockage local &amp; synchronisation cloud optionnelle :</strong> vos observations astronomiques, profils d’observation, soirées planifiées, sites favoris, instruments, sauvegardes hors-ligne, historiques IA, rappels et réglages restent stockés localement sur votre appareil. La synchronisation optionnelle via <strong>Apple iCloud / Game Center</strong> ou <strong>Google Auto Backup</strong> est désactivée par défaut et reste entièrement facultative.</li>
+        <li><strong>Position GPS &amp; services de données ouvertes :</strong> votre position est utilisée uniquement à votre demande pour calculer le ciel au-dessus de vous, l’horizon de relief et la météo locale. Des coordonnées arrondies sont transmises uniquement aux services ouverts nécessaires lors de la requête : météo (<strong>MET Norway</strong>, <strong>MétéoSuisse OGD</strong>), météo spatiale &amp; actualités (<strong>NOAA SWPC</strong>, <strong>NASA RSS</strong>), relief (<strong>AWS Open Data Terrain Tiles</strong>, <strong>swisstopo</strong>, <strong>IGN Géoplateforme</strong>), sommets &amp; toponymie (<strong>Wikidata</strong>, <strong>Wikipédia</strong>), routes et cours d’eau 3D (<strong>OpenStreetMap Overpass</strong>), éphémérides de stations spatiales (<strong>CelesTrak</strong>) et géocodage natif de l’appareil (<strong>Apple CLGeocoder / Android Geocoder</strong>).</li>
+        <li><strong>Caméra &amp; capteurs d’orientation :</strong> utilisés localement en temps réel pour superposer la carte du ciel et les sommets sur l’aperçu caméra (AR). Aucune image ni vidéo n’est enregistrée ou envoyée sur Internet.</li>
+        <li><strong>Réseau Wi-Fi local (pilotage de télescope optionnel) :</strong> dans le module <em>Utilisateur avancé</em>, l’application peut se connecter directement au réseau Wi-Fi local de votre télescope motorisé (TCP/IP local uniquement) pour le pointage GoTo et l’alignement. Aucune donnée n’est transmise à un serveur externe.</li>
+        <li><strong>Assistant Astro IA 100 % hors-ligne :</strong> si vous activez l’assistant IA, toute l’inférence est exécutée localement sur votre appareil (moteur <code>llama.cpp</code>). Le téléchargement optionnel d’un modèle open-source au format GGUF s’effectue directement depuis <strong>Hugging Face</strong> à votre demande explicite ; vos questions et conversations ne quittent jamais votre appareil.</li>
+        <li><strong>Microphone &amp; reconnaissance vocale (optionnels) :</strong> utilisés uniquement lorsque vous activez l’assistant vocal Astro IA pour dicter vos questions mains libres via les APIs natives de votre appareil (Apple Speech / Android SpeechRecognizer). Aucun enregistrement audio n’est conservé ni envoyé sur un serveur Stelladex.</li>
+        <li><strong>Photothèque &amp; exports :</strong> l’accès en écriture à la photothèque sert exclusivement à enregistrer vos schémas d’ensoleillement de randonnée lorsque vous choisissez de les exporter. Les sauvegardes JSON/CSV et diplômes PDF sont générés localement.</li>
+        <li><strong>Notifications &amp; Live Activities :</strong> planifiées localement sur votre appareil selon le mode choisi (<em>Discret</em>, <em>Standard</em> ou <em>Encoche + Verrouillé</em>), y compris l’indicateur optionnel de suivi continu de télescope.</li>
+        <li><strong>Mode Fun alternatif (sans publicité) :</strong> aucune donnée personnelle n’est collectée ni partagée, et toute publicité ainsi que les SDK publicitaires sont strictement bloqués lorsque ce mode est actif.</li>
+        <li><strong>Publicité récompensée (offre Gratuite) &amp; Consentement UMP :</strong> en statut Gratuit (hors Mode Fun alternatif et hors Mac), l’application propose des vidéos récompensées optionnelles via <strong>Google AdMob</strong> avec recueil préalable du consentement <strong>Google UMP (RGPD UE/UK/Suisse)</strong>, modifiable à tout moment depuis <em>Réglages</em>. Les abonnés <strong>Stelladex Pro</strong> ne chargent aucun SDK publicitaire.</li>
+      </ul>
+      <p><strong>Contact :</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="en">
+      <h2>🇬🇧 Privacy Policy (English)</h2>
+      <p class="muted">Last updated: December 2026</p>
+      <p>
+        <strong>Stelladex</strong> strictly respects your privacy. The app requires no proprietary account, collects no personally
+        identifiable information, includes no behavioral analytics SDKs, and never sells user data to third parties.
+      </p>
+      <ul>
+        <li><strong>Local Storage &amp; Optional Cloud Sync:</strong> your observing logs, observer profiles, planned sessions, saved sites, instruments, offline caches, AI chat history, reminders, and settings are stored locally on your device. Optional sync via <strong>Apple iCloud / Game Center</strong> or <strong>Google Auto Backup</strong> is off by default and completely optional.</li>
+        <li><strong>GPS Location &amp; Open-Data Services:</strong> used only when requested to compute the sky above you, terrain horizon, and local observing weather. Rounded coordinates are sent only to open-data endpoints required for your query: weather (<strong>MET Norway</strong>, <strong>MeteoSwiss OGD</strong>), space weather &amp; news (<strong>NOAA SWPC</strong>, <strong>NASA RSS</strong>), elevation (<strong>AWS Open Data Terrain Tiles</strong>, <strong>swisstopo</strong>, <strong>IGN Géoplateforme</strong>), peaks &amp; summaries (<strong>Wikidata</strong>, <strong>Wikipedia</strong>), 3D roads and waterways (<strong>OpenStreetMap Overpass</strong>), orbital station ephemerides (<strong>CelesTrak</strong>), and native device geocoding (<strong>Apple CLGeocoder / Android Geocoder</strong>).</li>
+        <li><strong>Camera &amp; Motion Sensors:</strong> used locally in real time to overlay the sky map and peaks onto your camera view (AR). No photos or videos are recorded or uploaded.</li>
+        <li><strong>Local Wi-Fi Network (Optional Telescope Control):</strong> in <em>Advanced mode</em>, Stelladex can connect directly over your local Wi-Fi network (local TCP/IP only) to motorized GoTo telescopes for slewing and alignment. No telescope data leaves your local network.</li>
+        <li><strong>On-Device Astro AI Assistant:</strong> if enabled, all AI inference runs 100% locally on your device (<code>llama.cpp</code>). Optional downloads of open-source GGUF model files happen directly from <strong>Hugging Face</strong> only when you trigger them; your prompts and conversations never leave your device.</li>
+        <li><strong>Microphone &amp; Speech Recognition (Optional):</strong> used only when you activate the hands-free Astro AI voice assistant via native OS speech APIs (Apple Speech / Android SpeechRecognizer). No audio is stored or sent to any Stelladex server.</li>
+        <li><strong>Photo Library &amp; Exports:</strong> add-only photo library access is used solely when you save hiking sun-exposure charts. JSON/CSV backups and PDF diplomas are generated locally.</li>
+        <li><strong>Notifications &amp; Live Activities:</strong> scheduled locally on your device according to your chosen mode (<em>Quiet</em>, <em>Standard</em>, or <em>Dynamic Island + Lock Screen</em>), including the optional ongoing telescope tracking notification.</li>
+        <li><strong>Alternative Fun Mode (Ad-Free):</strong> no personal data is collected or shared and all ads and ad SDKs are strictly blocked while this mode is active.</li>
+        <li><strong>Rewarded Ads (Free Tier) &amp; UMP Consent:</strong> on the Free tier (outside Alternative Fun Mode and Mac), Stelladex offers optional rewarded videos via <strong>Google AdMob</strong> with prior <strong>Google UMP (GDPR EEA/UK/Switzerland)</strong> consent, manageable anytime in <em>Settings</em>. <strong>Stelladex Pro</strong> subscribers never initialize or load any ad SDK.</li>
+      </ul>
+      <p><strong>Contact:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="es">
+      <h2>🇪🇸 Política de privacidad (Español)</h2>
+      <p class="muted">Última actualización: noviembre de 2026</p>
+      <p>
+        <strong>Stelladex</strong> respeta estrictamente tu privacidad. La aplicación no requiere cuenta, no recopila
+        datos personales identificativos, no incluye herramientas de rastreo y nunca vende datos a terceros.
+      </p>
+      <ul>
+        <li><strong>Almacenamiento 100 % local:</strong> tus observaciones, perfiles, sesiones planificadas, sitios favoritos, instrumentos, cachés sin conexión, historial de IA, avisos y ajustes se guardan únicamente en tu dispositivo.</li>
+        <li><strong>Ubicación GPS y servicios de datos abiertos:</strong> se utiliza solo cuando lo solicitas para calcular el cielo, el horizonte de relieve y la meteorología local. Las coordenadas redondeadas solo se envían a los servicios abiertos necesarios: meteorología (<strong>MET Norway</strong>), relieve (<strong>AWS Open Data Terrain Tiles</strong>, <strong>swisstopo</strong>, <strong>IGN Géoplateforme</strong>), cimas y resúmenes (<strong>Wikidata</strong>, <strong>Wikipedia</strong>), carreteras y ríos 3D (<strong>OpenStreetMap Overpass</strong>), estaciones orbitales (<strong>CelesTrak</strong>) y geocodificación nativa (<strong>Apple CLGeocoder / Android Geocoder</strong>).</li>
+        <li><strong>Cámara y sensores de movimiento:</strong> se usan localmente en tiempo real para superponer el mapa celeste y las cimas sobre la cámara (AR). No se graba ni se sube ninguna imagen o vídeo.</li>
+        <li><strong>Red Wi-Fi local (control opcional de telescopio):</strong> en el <em>modo Avanzado</em>, la app se conecta directamente a la red Wi-Fi local de tu telescopio motorizado (solo TCP/IP local) para el control GoTo y la alineación, sin enviar datos a servidores externos.</li>
+        <li><strong>Asistente Astro IA sin conexión:</strong> toda la inferencia se ejecuta localmente en tu dispositivo (<code>llama.cpp</code>). La descarga opcional de un modelo abierto GGUF se realiza directamente desde <strong>Hugging Face</strong> bajo tu petición; tus conversaciones nunca salen del dispositivo.</li>
+        <li><strong>Micrófono y reconocimiento de voz (opcional):</strong> se utilizan únicamente cuando activas el asistente vocal Astro IA mediante las APIs nativas del sistema (Apple Speech / Android SpeechRecognizer). No se guarda ni envía ningún audio a servidores de Stelladex.</li>
+        <li><strong>Fototeca y exportaciones:</strong> el permiso de escritura en la fototeca se usa únicamente para guardar tus diagramas de sol/sombra de ruta. Las copias JSON/CSV y diplomas PDF se generan localmente.</li>
+        <li><strong>Notificaciones y Live Activities:</strong> programadas localmente según tu modo elegido (<em>Discreto</em>, <em>Estándar</em> o <em>Dynamic Island + Bloqueo</em>), incluido el aviso opcional de seguimiento activo del telescopio.</li>
+        <li><strong>Modo Fun alternativo (sin anuncios):</strong> no se recopilan ni comparten datos personales y cualquier anuncio queda estrictamente bloqueado.</li>
+        <li><strong>Anuncios recompensados (plan Gratuito) y consentimiento UMP:</strong> en el plan Gratuito (fuera del Modo Fun y Mac), la app ofrece vídeos recompensados opcionales mediante <strong>Google AdMob</strong> con consentimiento previo <strong>Google UMP (RGPD)</strong>, modificable en cualquier momento desde <em>Ajustes</em>. Los suscriptores de <strong>Stelladex Pro</strong> no cargan ningún SDK publicitario.</li>
+      </ul>
+      <p><strong>Contacto:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="de">
+      <h2>🇩🇪 Datenschutzerklärung (Deutsch)</h2>
+      <p class="muted">Letzte Aktualisierung: November 2026</p>
+      <p>
+        <strong>Stelladex</strong> schützt deine Privatsphäre konsequent. Die App benötigt kein Benutzerkonto, erhebt keine
+        personenbezogenen Daten, enthält keine Tracking-SDKs und verkauft niemals Daten an Dritte.
+      </p>
+      <ul>
+        <li><strong>100 % lokale Speicherung:</strong> Beobachtungsprotokolle, Profile, geplante Abende, Standorte, Instrumente, Offline-Caches, KI-Verläufe, Erinnerungen und Einstellungen bleiben ausschließlich auf deinem Gerät.</li>
+        <li><strong>GPS &amp; Open-Data-Dienste:</strong> Dein Standort wird nur auf Anfrage genutzt, um Himmel, Geländeprofil und Beobachtungswetter zu berechnen. Gerundete Koordinaten werden nur an benötigte offene Dienste übermittelt: <strong>MET Norway</strong> (Wetter), <strong>AWS Open Data Terrain Tiles / swisstopo / IGN</strong> (Höhendaten), <strong>Wikidata / Wikipedia</strong> (Gipfel), <strong>OpenStreetMap Overpass</strong> (3D-Straßen &amp; Gewässer), <strong>CelesTrak</strong> (Raumstationen) sowie native Geokodierung (<strong>Apple CLGeocoder / Android Geocoder</strong>).</li>
+        <li><strong>Kamera &amp; Bewegungssensoren:</strong> Werden lokal in Echtzeit für die AR-Überlagerung von Sternkarte und Gipfeln genutzt. Es werden keine Fotos oder Videos hochgeladen.</li>
+        <li><strong>Lokales WLAN (optionale Teleskopsteuerung):</strong> Im <em>Erweiterten Modus</em> verbindet sich Stelladex direkt über das lokale WLAN mit deinem GoTo-Teleskop (nur lokales TCP/IP). Keine Daten verlassen dein lokales Netz.</li>
+        <li><strong>Lokaler Astro-KI-Assistent:</strong> Alle Berechnungen laufen vollständig lokal auf dem Gerät (<code>llama.cpp</code>). Optionale Open-Source-GGUF-Modelle werden nur auf deinen Wunsch von <strong>Hugging Face</strong> geladen; deine Chats verlassen niemals dein Gerät.</li>
+        <li><strong>Mikrofon &amp; Spracherkennung (optional):</strong> Werden nur verwendet, wenn du den Astro-KI-Sprachassistenten aktivierst (native System-APIs Apple Speech / Android SpeechRecognizer). Es werden keine Audioaufnahmen auf Stelladex-Servern gespeichert.</li>
+        <li><strong>Fotomediathek &amp; Benachrichtigungen:</strong> Schreibzugriff auf die Fotomediathek speichert nur exportierte Wanderdiagramme; Benachrichtigungen und Live Activities laufen vollständig lokal.</li>
+        <li><strong>Alternativer Fun-Modus, optionale Werbung &amp; UMP-Einwilligung:</strong> Im alternativen Fun-Modus werden keinerlei Daten erhoben und sämtliche Werbung strikt blockiert. Im kostenlosen Tarif (außerhalb des Fun-Modus/Mac) stehen optionale belohnte Videos über <strong>Google AdMob</strong> mit vorheriger <strong>Google-UMP-Einwilligung (DSGVO)</strong> zur Verfügung, jederzeit änderbar in den <em>Einstellungen</em>. <strong>Stelladex Pro</strong>-Abonnenten laden kein Werbe-SDK.</li>
+      </ul>
+      <p><strong>Kontakt:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="it">
+      <h2>🇮🇹 Informativa sulla privacy (Italiano)</h2>
+      <p class="muted">Ultimo aggiornamento: dicembre 2026</p>
+      <p>
+        <strong>Stelladex</strong> rispetta rigorosamente la tua privacy. L’app non richiede alcun account proprietario,
+        non raccoglie dati personali identificativi, non include SDK di tracciamento comportamentale e non vende mai dati a terzi.
+      </p>
+      <ul>
+        <li><strong>Archiviazione locale e sincronizzazione cloud opzionale:</strong> le tue osservazioni astronomiche, profili, serate pianificate, siti salvati, strumenti, cache offline, cronologia IA, promemoria e impostazioni restano salvati localmente sul dispositivo. La sincronizzazione opzionale tramite <strong>Apple iCloud / Game Center</strong> o <strong>Google Auto Backup</strong> è disattivata per impostazione predefinita.</li>
+        <li><strong>Posizione GPS e servizi open data:</strong> utilizzata solo su tua richiesta per calcolare il cielo, il profilo altimetrico 360° e il meteo locale. Coordinate arrotondate vengono inviate solo ai servizi aperti necessari: meteo (<strong>MET Norway</strong>, <strong>MeteoSvizzera OGD</strong>), meteo spaziale e news (<strong>NOAA SWPC</strong>, <strong>NASA RSS</strong>), rilievo (<strong>AWS Open Data Terrain Tiles</strong>, <strong>swisstopo</strong>, <strong>IGN</strong>), vette (<strong>Wikidata</strong>, <strong>Wikipedia</strong>), strade/fiumi 3D (<strong>OpenStreetMap Overpass</strong>), stazioni orbitali (<strong>CelesTrak</strong>) e geocodifica nativa.</li>
+        <li><strong>Fotocamera, sensori e Wi-Fi locale:</strong> fotocamera e sensori di movimento vengono elaborati localmente in tempo reale (nessuna foto o video viene inviato online). Il collegamento al telescopio Wi-Fi GoTo avviene esclusivamente sulla rete TCP/IP locale.</li>
+        <li><strong>Astro IA locale, microfono e voce (opzionali):</strong> tutta l’inferenza IA viene eseguita 100 % localmente (<code>llama.cpp</code>; download opzionale dei modelli GGUF da <strong>Hugging Face</strong>). Microfono e riconoscimento vocale nativo sono usati solo quando attivi l’assistente vocale, senza invio di audio a server Stelladex.</li>
+        <li><strong>Libreria foto, notifiche e Live Activities:</strong> l’accesso in sola scrittura alla libreria foto serve esclusivamente a salvare i grafici esportati; notifiche e Live Activities sono programmate localmente sul dispositivo.</li>
+        <li><strong>Modalità Fun alternativa, annunci con premio (piano Gratuito) e consenso UMP:</strong> in Modalità Fun alternativa tutta la pubblicità è rigorosamente bloccata. Nel piano Gratuito (fuori da Modalità Fun e Mac), l’app offre video con premio opzionali tramite <strong>Google AdMob</strong> con consenso preventivo <strong>Google UMP (GDPR)</strong>, modificabile in qualsiasi momento nelle <em>Impostazioni</em>. Gli abbonati <strong>Stelladex Pro</strong> non caricano alcun SDK pubblicitario.</li>
+      </ul>
+      <p><strong>Contatto:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="ja">
+      <h2>🇯🇵 プライバシーポリシー (日本語)</h2>
+      <p class="muted">最終更新日：2026年11月</p>
+      <p>
+        <strong>Stelladex</strong>はユーザーのプライバシーを厳格に保護します。アカウント作成は不要で、個人を特定できる情報の収集や第三者へのデータ販売は一切行いません。
+      </p>
+      <ul>
+        <li><strong>100% ローカル保存：</strong>観測記録、プロフィール、観望会スケジュール、観測地、機材、オフラインキャッシュ、AI会話履歴、通知設定はすべて端末内にのみ保存されます。</li>
+        <li><strong>位置情報とオープンデータAPI：</strong>現在地は星空・地形・天気の計算にのみ使用され、丸められた座標が必要なオープンデータサービス（<strong>MET Norway</strong>、<strong>AWS Open Data Terrain Tiles / swisstopo / IGN</strong>、<strong>Wikidata / Wikipedia</strong>、<strong>OpenStreetMap Overpass</strong>、<strong>CelesTrak</strong>、およびOS標準のジオコーダ）にのみ送信されます。</li>
+        <li><strong>カメラとモーションセンサー：</strong>AR星図や山頂表示のために端末内でリアルタイム処理されます。画像や動画が外部へ送信されることはありません。</li>
+        <li><strong>ローカルWi-Fi（自動導入望遠鏡連携）：</strong>上級者モードでは、端末と望遠鏡のローカルWi-Fi間で直接TCP通信を行います。外部サーバーへは送信されません。</li>
+        <li><strong>オンデバイス天文AI：</strong>AI推論はすべて端末内（<code>llama.cpp</code>）で完結します。任意のオープンソースGGUFモデルのみユーザー操作により<strong>Hugging Face</strong>からダウンロードされ、会話内容が外部送信されることはありません。</li>
+        <li><strong>生体認証・写真ライブラリ・通知：</strong>Face ID／指紋認証はロックされたファンモード解除のみにOS経由で使用されます。写真ライブラリは登山日照図の保存時のみ書き込み、通知およびLive Activitiesはすべて端末内で完結します。</li>
+        <li><strong>ファンモードと広告について：</strong>ファンモードでは広告および広告SDKは完全に無効化されます。無料版では事前同意（Google UMP）の上で任意のリワード広告を提供します。</li>
+      </ul>
+      <p><strong>お問い合わせ：</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="pt">
+      <h2>🇵🇹 Política de Privacidade (Português)</h2>
+      <p class="muted">Última atualização: novembro de 2026</p>
+      <p>
+        O <strong>Stelladex</strong> respeita rigorosamente a tua privacidade. A aplicação não exige conta de utilizador,
+        não recolhe dados pessoais identificáveis, não inclui rastreadores e nunca vende dados a terceiros.
+      </p>
+      <ul>
+        <li><strong>Armazenamento 100% local:</strong> registos de observação, perfis, sessões planeadas, locais guardados, instrumentos, caches offline, histórico da IA, lembretes e definições ficam apenas no teu dispositivo.</li>
+        <li><strong>Localização GPS e serviços de dados abertos:</strong> usada apenas a pedido para calcular o céu, o horizonte de relevo e a meteorologia local. As coordenadas arredondadas são enviadas apenas aos serviços abertos necessários: <strong>MET Norway</strong>, <strong>AWS Open Data Terrain Tiles / swisstopo / IGN</strong>, <strong>Wikidata / Wikipedia</strong>, <strong>OpenStreetMap Overpass</strong>, <strong>CelesTrak</strong> e geocodificação nativa do sistema.</li>
+        <li><strong>Câmara e sensores de movimento:</strong> utilizados localmente em tempo real para sobrepor o mapa celeste e os cumes na câmara (RA). Nenhuma foto ou vídeo é enviado para a Internet.</li>
+        <li><strong>Rede Wi-Fi local (controlo opcional de telescópio):</strong> no <em>modo Avançado</em>, o Stelladex liga-se diretamente à rede Wi-Fi local do teu telescópio motorizado (TCP/IP local) para controlo GoTo e alinhamento, sem envio para servidores externos.</li>
+        <li><strong>Assistente Astro IA offline:</strong> toda a inferência ocorre localmente no dispositivo (<code>llama.cpp</code>). A transferência opcional de modelos open-source GGUF é feita diretamente do <strong>Hugging Face</strong> a teu pedido; as tuas conversas nunca saem do dispositivo.</li>
+        <li><strong>Biometria, Fototeca e Notificações:</strong> o Face ID / impressão digital desbloqueia apenas localmente o Modo Fun alternativo; o acesso de escrita à fototeca guarda apenas diagramas de caminhada; notificações e Live Activities funcionam localmente.</li>
+        <li><strong>Modo Fun alternativo e publicidade:</strong> no Modo Fun alternativo toda a publicidade é estritamente bloqueada; no plano Gratuito existem vídeos recompensados opcionais com consentimento prévio Google UMP (RGPD).</li>
+      </ul>
+      <p><strong>Contacto:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="pl">
+      <h2>🇵🇱 Polityka prywatności (Polski)</h2>
+      <p class="muted">Ostatnia aktualizacja: listopad 2026</p>
+      <p><strong>Stelladex</strong> ściśle chroni Twoją prywatność. Aplikacja nie wymaga konta, nie zbiera danych osobowych, nie zawiera narzędzi śledzących i nie sprzedaje danych.</p>
+      <ul>
+        <li><strong>100% lokalne przechowywanie:</strong> obserwacje, profile, sesje, miejsca, sprzęt, pamięć offline, czaty AI i ustawienia pozostają wyłącznie na urządzeniu.</li>
+        <li><strong>GPS i otwarte dane:</strong> zaokrąglone współrzędne są wysyłane wyłącznie na Twoje żądanie do otwartych usług (MET Norway, AWS Terrain Tiles / swisstopo / IGN, Wikidata / Wikipedia, OpenStreetMap Overpass, CelesTrak oraz natywny geokoder).</li>
+        <li><strong>Kamera, lokalne Wi-Fi (GoTo) i lokalne AI:</strong> obraz z kamery, komunikacja TCP z teleskopem i wnioskowanie AI (<code>llama.cpp</code>) działają lokalnie; opcjonalne modele GGUF pobierane są z Hugging Face tylko na Twoje żądanie.</li>
+        <li><strong>Biometria, Galeria, Powiadomienia i Tryb Fun:</strong> Face ID odblokowuje wyłącznie zablokowany Tryb Fun; zapis do galerii służy eksportowi wykresów; powiadomienia i Live Activities działają lokalnie; Tryb Fun całkowicie blokuje reklamy.</li>
+      </ul>
+      <p><strong>Kontakt:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="zh">
+      <h2>🇨🇳 隐私政策 (中文)</h2>
+      <p class="muted">最后更新：2026年11月</p>
+      <p><strong>Stelladex</strong> 严格保护您的隐私。本应用无需注册账号，不收集个人身份信息，不包含行为追踪 SDK，也绝不出售用户数据。</p>
+      <ul>
+        <li><strong>100% 本地存储：</strong>您的观测日志、个人资料、观星日程、观测点、器材、离线缓存、AI 对话历史及设置仅保存在本机。</li>
+        <li><strong>GPS 与开放数据接口：</strong>仅在您操作时发送四舍五入后的坐标至必要的开放数据服务（MET Norway、AWS Terrain Tiles / swisstopo / IGN、Wikidata / Wikipedia、OpenStreetMap Overpass、CelesTrak 及系统地理编码）。</li>
+        <li><strong>相机、本地 Wi-Fi 望远镜与端侧 AI：</strong>AR 相机、望远镜本地 TCP 通信以及 AI 推理（<code>llama.cpp</code>）均在本地运行；仅在您主动点击时从 Hugging Face 下载开源 GGUF 模型。</li>
+        <li><strong>生物识别、相册、通知与趣味模式：</strong>面容/指纹仅用于本地解锁趣味模式；相册写入仅用于保存日照图；通知与灵动岛均在本地调度；趣味模式完全屏蔽广告。</li>
+      </ul>
+      <p><strong>联系邮箱：</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="cs">
+      <h2>🇨🇿 Zásady ochrany soukromí (Čeština)</h2>
+      <p class="muted">Poslední aktualizace: listopad 2026</p>
+      <p><strong>Stelladex</strong> přísně chrání vaše soukromí. Aplikace nevyžaduje účet, neshromažďuje osobní údaje, neobsahuje sledovací SDK a nikdy neprodává data třetím stranám.</p>
+      <ul>
+        <li><strong>100 % lokální úložiště:</strong> pozorování, profily, plánované noci, lokality, vybavení, offline cache, historie AI a nastavení zůstávají pouze ve vašem zařízení.</li>
+        <li><strong>GPS a otevřená data:</strong> zaokrouhlené souřadnice se odesílají pouze na vyžádání otevřeným službám (MET Norway, AWS Terrain Tiles / swisstopo / IGN, Wikidata / Wikipedia, OpenStreetMap Overpass, CelesTrak a nativní geokodér).</li>
+        <li><strong>Kamera, místní Wi-Fi (GoTo) a lokální AI:</strong> AR kamera, lokální TCP komunikace s dalekohledem i výpočty AI (<code>llama.cpp</code>) běží lokálně; volitelné GGUF modely se stahují z Hugging Face pouze na vaši žádost.</li>
+        <li><strong>Biometrie, Fotogalerie, Oznámení a Režim Fun:</strong> Face ID lokálně odemyká uzamčený režim Fun; zápis do galerie ukládá pouze exportované grafy; oznámení i Live Activities jsou lokální; režim Fun zcela blokuje reklamy.</li>
+      </ul>
+      <p><strong>Kontakt:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="he" dir="rtl" lang="he">
+      <h2>🇮🇱 מדיניות פרטיות (עברית)</h2>
+      <p class="muted">עדכון אחרון: נובמבר 2026</p>
+      <p><strong>Stelladex</strong> מכבדת בקפדנות את פרטיותך. האפליקציה אינה דורשת חשבון, אינה אוספת מידע אישי מזהה, אינה כוללת כלי מעקב ואינה מוכרת נתונים לצדדים שלישיים.</p>
+      <ul>
+        <li><strong>אחסון 100% מקומי:</strong> תצפיות, פרופילים, לילות מתוכננים, אתרים, ציוד, מטמון אופליין, שיחות AI והגדרות נשמרים במכשירך בלבד.</li>
+        <li><strong>GPS ושירותי מידע פתוח:</strong> קואורדינטות מעוגלות נשלחות רק לבקשתך לשירותים פתוחים נדרשים (MET Norway, AWS Terrain Tiles / swisstopo / IGN, Wikidata / Wikipedia, OpenStreetMap Overpass, CelesTrak וגיאוקודר מקומי).</li>
+        <li><strong>מצלמה, Wi-Fi מקומי לטלסקופ ו-AI במכשיר:</strong> מצלמת AR, תקשורת TCP מקומית לטלסקופ והסקת AI ‏(<code>llama.cpp</code>) פועלות במכשיר בלבד; הורדת מודלי GGUF מ-Hugging Face מתבצעת רק ביוזמתך.</li>
+        <li><strong>ביומטריה, גלריה, התראות ומצב Fun:</strong> Face ID משמש רק לפתיחת מצב Fun הנעול; שמירה בגלריה משמשת לתרשימי טיול בלבד; התראות ו-Live Activities פועלות מקומית; מצב Fun חוסם לחלוטין פרסומות.</li>
+      </ul>
+      <p><strong>יצירת קשר:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+
+    <hr />
+
+    <section id="ar" dir="rtl" lang="ar">
+      <h2>🇸🇦 سياسة الخصوصية (العربية)</h2>
+      <p class="muted">آخر تحديث: نوفمبر 2026</p>
+      <p>يحترم تطبيق <strong>Stelladex</strong> خصوصيتك بشكل صارم. لا يتطلب التطبيق حسابًا، ولا يجمع بيانات شخصية تعريفية، ولا يحتوي على أدوات تتبع، ولا يبيع أي بيانات لأطراف ثالثة.</p>
+      <ul>
+        <li><strong>تخزين محلي 100%:</strong> تبقى ملاحظاتك الفلكية وملفاتك الشخصية وجلساتك ومواقعك ومعداتك وذاكرة عدم الاتصال ومحادثات الذكاء الاصطناعي وإعداداتك على جهازك فقط.</li>
+        <li><strong>الموقع GPS وخدمات البيانات المفتوحة:</strong> تُرسل الإحداثيات المقرّبة عند طلبك فقط إلى الخدمات المفتوحة اللازمة (MET Norway، وAWS Terrain Tiles / swisstopo / IGN، وWikidata / Wikipedia، وOpenStreetMap Overpass، وCelesTrak، والترميز الجغرافي الأصلي).</li>
+        <li><strong>الكاميرا وشبكة Wi-Fi المحلية والذكاء الاصطناعي المحلي:</strong> تعمل الكاميرا والاتصال المحلي TCP بالتلسكوب ومحرك الذكاء الاصطناعي (<code>llama.cpp</code>) على الجهاز بالكامل؛ ويتم تنزيل نماذج GGUF من Hugging Face فقط بناءً على طلبك الصريح.</li>
+        <li><strong>القياسات الحيوية والصور والإشعارات ووضع Fun:</strong> تُستخدم بصمة الوجه/الإصبع محليًا لفتح وضع Fun المقفل فقط، والكتابة في مكتبة الصور لحفظ المخططات المصدّرة فقط، والإشعارات وLive Activities محلية بالكامل، ويحظر وضع Fun الإعلانات بالكامل.</li>
+      </ul>
+      <p><strong>التواصل:</strong> <code>contact@stelladex.app</code></p>
+    </section>
+  </main>
+</body>
+</html>
